@@ -55,11 +55,25 @@
 
 ## 📂 Portfolio
 
-- [Python Exercises](https://github.com/87yakirs/python-exercises)
+### 🏭 FactoryPulse – Quality Intelligence
 
-Additional academic and personal projects will be
-added as they are developed and documented.
+An AI-assisted industrial data analytics project using
+synthetic manufacturing data.
 
+- Python, SQL, SQLite, HTML, CSS and JavaScript
+- Analysis of 377,218 simulated production units
+- Interactive KPI dashboard and defect analysis
+- Production monitoring and CSV export
+- Automated testing with GitHub Actions
+- CI workflow completed successfully
+
+[🌐 Live Interactive Demo](https://87yakirs.github.io/FactoryPulse/) | [💻 Source Code](https://github.com/87yakirs/FactoryPulse)
+
+### 🐍 Python Exercises
+
+- [Python Exercises Repository](https://github.com/87yakirs/python-exercises)
+
+---
 ## 🎯 Career Interests
 
 - Software Development
